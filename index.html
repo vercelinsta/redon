@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Instagram Help Center</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f2f4f7;
+      margin: 0;
+      color: #1c1e21;
+    }
+
+    header {
+      background: #fff;
+      padding: 20px 24px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      text-align: center;
+    }
+
+    header img {
+      height: 90px;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      text-align: center;
+      color: #262626;
+    }
+
+    .search-bar {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      max-width: 600px;
+      padding: 14px 18px;
+      font-size: 16px;
+      border: 1px solid #ddd;
+      border-radius: 30px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+      transition: all 0.2s ease;
+    }
+
+    input[type="text"]:focus {
+      outline: none;
+      border-color: #0095f6;
+      box-shadow: 0 0 0 3px rgba(0,149,246,0.2);
+    }
+
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .topic-box {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+      transition: transform 0.2s ease;
+    }
+
+    .topic-box:hover {
+      transform: translateY(-4px);
+    }
+
+    .topic-box h3 {
+      font-size: 18px;
+      margin-bottom: 14px;
+      color: #262626;
+    }
+
+    .topic-box ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .topic-box ul li {
+      margin: 10px 0;
+    }
+
+    .topic-box ul li a {
+      color: #0095f6;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .topic-box ul li a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 40px 20px;
+      background: #fff;
+      text-align: center;
+      font-size: 13px;
+      color: #999;
+      border-top: 1px solid #eee;
+    }
+
+    footer a {
+      color: #999;
+      margin: 0 8px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="1.jpg" alt="Instagram Logo">
+  </header>
+
+  <div class="container">
+    <h1>Instagram Help Center</h1>
+    <div class="search-bar">
+      <input type="text" placeholder="Search help topics, issues, or FAQs...">
+    </div>
+<!-- Begin of Chaport Live Chat code -->
+<script type="text/javascript">
+(function(w,d,v3){
+w.chaportConfig = {
+appId : '6893a406fc5263b3593b8e9f'
+};
+
+if(w.chaport)return;v3=w.chaport={};v3._q=[];v3._l={};v3.q=function(){v3._q.push(arguments)};v3.on=function(e,fn){if(!v3._l[e])v3._l[e]=[];v3._l[e].push(fn)};var s=d.createElement('script');s.type='text/javascript';s.async=true;s.src='https://app.chaport.com/javascripts/insert.js';var ss=d.getElementsByTagName('script')[0];ss.parentNode.insertBefore(s,ss)})(window, document);
+</script>
+<!-- End of Chaport Live Chat code -->
+    <div class="topics">
+      <div class="topic-box">
+        <h3>Account & Login</h3>
+        <ul>
+          <li><a href="#">Recover hacked account</a></li>
+          <li><a href="#">Reset your password</a></li>
+          <li><a href="#">Update profile details</a></li>
+          <li><a href="#">Login issues</a></li>
+        </ul>
+      </div>
+
+      <div class="topic-box">
+        <h3>Privacy & Security</h3>
+        <ul>
+          <li><a href="#">Report abuse or threats</a></li>
+          <li><a href="#">Manage blocked users</a></li>
+          <li><a href="#">Control tagging settings</a></li>
+          <li><a href="#">Enable two-factor auth</a></li>
+        </ul>
+      </div>
+
+      <div class="topic-box">
+        <h3>Using Instagram</h3>
+        <ul>
+          <li><a href="#">Post photos & videos</a></li>
+          <li><a href="#">Edit stories & highlights</a></li>
+          <li><a href="#">Explore Reels</a></li>
+          <li><a href="#">Manage comments</a></li>
+        </ul>
+      </div>
+
+      <div class="topic-box">
+        <h3>Business Tools</h3>
+        <ul>
+          <li><a href="#">Switch to professional account</a></li>
+          <li><a href="#">View analytics</a></li>
+          <li><a href="#">Run promotions</a></li>
+          <li><a href="#">Use Creator Studio</a></li>
+        </ul>
+      </div>
+
+      <div class="topic-box">
+        <h3>Community Guidelines</h3>
+        <ul>
+          <li><a href="#">Review our policies</a></li>
+          <li><a href="#">Appeal a ban</a></li>
+          <li><a href="#">Content removals</a></li>
+          <li><a href="#">Copyright disputes</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <footer>
+    © 2025 Instagram by Meta · <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Contact</a>
+  </footer>
+</body>
+</html>
